@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>补款链接 - IR的杂货铺/IR的万事屋</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📦 选择补款链接</h1>
+        </header>
+
+        <section class="notice-card">
+            <div class="card">
+                <p>请根据之前<strong>下单定金时的店铺</strong>选择对应的补款链接，点击后会自动跳转。</p>
+                <p>如果不确定可以查看自己淘宝的订单记录或者咨询店主。</p>
+                <div class="important-notes">
+                    <p>🔹 已经通过<strong>转账方式</strong>补款的，请<strong>仅下单一件</strong></p>
+                    <p>🔹 选择通过<strong>淘宝平台</strong>补款的，请<strong>下单与补款额相应的件数</strong></p>
+                    <p class="example">（例：补款200元，则下单200件）</p>
+                </div>
+                <p class="tip">💡 Tips：在订单确认界面可以直接点击并输入下单数量，不需要一件件添加</p>
+            </div>
+        </section>
+
+        <!-- IR的杂货铺 -->
+        <section class="shop-section">
+            <div class="card shop-card">
+                <h2>🏪 IR的杂货铺</h2>
+                <p class="shop-desc">主要商品：碧蓝航线、NIKKE、明日方舟，单机游戏、动画相关周边等</p>
+                <div class="link-buttons">
+                    <a href="https://item.taobao.com/item.htm?ft=t&id=609368920320" target="_blank" class="link-btn pc-btn">
+                        <span class="link-icon">💻</span>
+                        <span>PC端跳转</span>
+                    </a>
+                    <a href="https://h5.m.taobao.com/awp/core/detail.htm?ft=t&id=609368920320" target="_blank" class="link-btn mobile-btn">
+                        <span class="link-icon">📱</span>
+                        <span>移动端跳转</span>
+                    </a>
+                    <button class="link-btn copy-mobile-btn" onclick="copyMobileLink('mobile-zahuopu')">
+                        <span class="link-icon">📋</span>
+                        <span>复制移动端链接</span>
+                    </button>
+                    <button class="link-btn copy-btn" onclick="copyTaokouling('taokouling-zahuopu')">
+                        <span class="link-icon">📋</span>
+                        <span>复制淘口令</span>
+                    </button>
+                </div>
+                <div id="copy-success-zahuopu" class="copy-success hidden">
+                    ✅ 复制成功，请打开淘宝APP自动跳转
+                </div>
+                <div id="copy-success-mobile-zahuopu" class="copy-success hidden">
+                    ✅ 复制成功，请粘贴到浏览器打开
+                </div>
+                <!-- 隐藏的淘口令和移动端链接 -->
+                <textarea id="taokouling-zahuopu" class="hidden-taokouling" readonly>【淘宝】7天无理由退货 https://e.tb.cn/h.R7dSIoe3QiZsL6x?tk=tK2xg0QMI49 HU071 「补款专用链接」
+点击链接直接打开 或者 淘宝搜索直接打开</textarea>
+                <textarea id="mobile-zahuopu" class="hidden-taokouling" readonly>https://h5.m.taobao.com/awp/core/detail.htm?ft=t&id=609368920320</textarea>
+            </div>
+        </section>
+
+        <!-- IR的万事屋 -->
+        <section class="shop-section">
+            <div class="card shop-card">
+                <h2>🏪 IR的万事屋</h2>
+                <p class="shop-desc">主要商品：碧蓝档案、VTB相关等</p>
+                <div class="link-buttons">
+                    <a href="https://item.taobao.com/item.htm?ft=t&id=673301196998" target="_blank" class="link-btn pc-btn">
+                        <span class="link-icon">💻</span>
+                        <span>PC端跳转</span>
+                    </a>
+                    <a href="https://h5.m.taobao.com/awp/core/detail.htm?ft=t&id=673301196998" target="_blank" class="link-btn mobile-btn">
+                        <span class="link-icon">📱</span>
+                        <span>移动端跳转</span>
+                    </a>
+                    <button class="link-btn copy-mobile-btn" onclick="copyMobileLink('mobile-wanshiwu')">
+                        <span class="link-icon">📋</span>
+                        <span>复制移动端链接</span>
+                    </button>
+                    <button class="link-btn copy-btn" onclick="copyTaokouling('taokouling-wanshiwu')">
+                        <span class="link-icon">📋</span>
+                        <span>复制淘口令</span>
+                    </button>
+                </div>
+                <div id="copy-success-wanshiwu" class="copy-success hidden">
+                    ✅ 复制成功，请打开淘宝APP自动跳转
+                </div>
+                <div id="copy-success-mobile-wanshiwu" class="copy-success hidden">
+                    ✅ 复制成功，请粘贴到浏览器打开
+                </div>
+                <!-- 隐藏的淘口令和移动端链接 -->
+                <textarea id="taokouling-wanshiwu" class="hidden-taokouling" readonly>【淘宝】7天无理由退货 https://e.tb.cn/h.R7dqgEoZ703xSTl?tk=iKVKg0Qzr55 MF287 「补款专用链接/万能拍/各种代购」
+点击链接直接打开 或者 淘宝搜索直接打开</textarea>
+                <textarea id="mobile-wanshiwu" class="hidden-taokouling" readonly>https://h5.m.taobao.com/awp/core/detail.htm?ft=t&id=673301196998</textarea>
+            </div>
+        </section>
+
+        <div class="back-wrapper">
+            <a href="index.html" class="back-btn">← 返回首页</a>
+        </div>
+
+        <footer class="footer">
+            <p>如有疑问，请联系店主确认后再操作</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

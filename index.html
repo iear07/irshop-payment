@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IR的杂货铺/IR的万事屋 - 补款专用页面</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🛒 IR的杂货铺 / IR的万事屋</h1>
+            <p class="subtitle">补款专用页面</p>
+        </header>
+
+        <section class="notice-card">
+            <div class="card">
+                <p>由于淘宝目前手续费较高，推荐使用<strong>微信 / 支付宝转账</strong>方式补款。</p>
+                <div class="flow-steps">
+                    <div class="step">
+                        <span class="step-number">1</span>
+                        <span>微信/支付宝转账</span>
+                    </div>
+                    <span class="step-arrow">→</span>
+                    <div class="step">
+                        <span class="step-number">2</span>
+                        <span>淘宝补款链接下单一件<br><small>（用于打单发货）</small></span>
+                    </div>
+                    <span class="step-arrow">→</span>
+                    <div class="step">
+                        <span class="step-number">3</span>
+                        <span>等待到货</span>
+                    </div>
+                </div>
+                <p class="note">如果不方便转账或者不放心，也可以走淘宝平台补款。小店不易，请多谅解 🙏</p>
+                <p class="warning">⚠️ 注意：如果不知道补款的具体金额，请先联系店主确认。</p>
+            </div>
+        </section>
+
+        <section class="action-buttons">
+            <h2>请选择补款方式</h2>
+            <div class="button-group">
+                <button class="pay-btn alipay-btn" onclick="showPayment('alipay')">
+                    <span class="pay-text">通过支付宝转账补款</span>
+                </button>
+                <button class="pay-btn wechat-btn" onclick="showPayment('wechat')">
+                    <span class="pay-text">通过微信转账补款</span>
+                </button>
+                <button class="pay-btn taobao-btn" onclick="goToSupplement()">
+                    <span class="pay-text">通过淘宝下单补款</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- 支付宝付款详情 -->
+        <section id="alipay-section" class="payment-detail hidden">
+            <div class="card payment-card">
+                <h3>💙 支付宝转账</h3>
+                <div class="account-info">
+                    <p>支付宝账号：<strong>18143465670</strong> <button class="copy-account-btn" onclick="copyAccount()">复制</button></p>
+                    <p class="verify-note">实名验证：王*鹏</p>
+                </div>
+                <div class="qr-code-wrapper">
+                    <img src="zfb.jpg" alt="支付宝付款码" class="qr-code">
+                </div>
+                <p class="scan-tip">请打开支付宝"扫一扫"扫描上方付款码</p>
+                <button class="next-btn" onclick="goToSupplement()">✅ 我已经转账，下一步</button>
+            </div>
+        </section>
+
+        <!-- 微信付款详情 -->
+        <section id="wechat-section" class="payment-detail hidden">
+            <div class="card payment-card">
+                <h3>💚 微信转账</h3>
+                <div class="qr-code-wrapper">
+                    <img src="wx.png" alt="微信付款码" class="qr-code">
+                </div>
+                <p class="scan-tip">请打开微信"扫一扫"扫描上方付款码</p>
+                <button class="next-btn" onclick="goToSupplement()">✅ 我已经转账，下一步</button>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>如有疑问，请联系店主确认后再操作</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
